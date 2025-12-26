@@ -9,8 +9,6 @@ This repository consolidates my knowledge ranging from **OPC-UA Machine Communic
 ## 🏭 1. Thailand’s Industrial Automation
 **Goal:** Understanding the convergence of IT and OT to modernize Thailand's manufacturing landscape through "Computer & Embedded Co-Op".
 
-![Automation Co-Op]
-
 ### 🔹 Modern Infrastructure
 * **Real-Time Data Integration:**
     * Techniques for synchronizing data between high-speed embedded controllers and high-level computing systems.
@@ -26,16 +24,12 @@ This repository consolidates my knowledge ranging from **OPC-UA Machine Communic
 ## 🔗 2. Industrial Networking and IoT (OPC-UA)
 **Goal:** Mastering **OPC-UA (Open Platform Communications Unified Architecture)**, the global standard for secure machine-to-machine communication.
 
-![M2M Architecture]
-
 ### 🔹 Machine-to-Machine Communication (M2M)
 * **OPC-UA Architecture:**
     * Understanding the robust Information Model that allows machines to describe their own data structures.
     * Implementing **Authentication & Encryption** (X.509 Certificates) to secure data in transit.
 
 ### 🔹 Implementation & Client Development
-![OPC-UA Implementation]
-![TypeScript Node.js]
 
 * **Server Side (PLC Simulation):** Simulating PLC data nodes to test connectivity without risking physical hardware.
 * **Client Side Programming:**
@@ -47,8 +41,6 @@ This repository consolidates my knowledge ranging from **OPC-UA Machine Communic
 ## 🧊 3. Digital Twins & Simulation
 **Goal:** Creating accurate virtual replicas of physical systems to simulate, predict, and optimize performance before implementation.
 
-![3D Modeling]
-
 ### 🔹 3D Modeling & Visualization
 * **Asset Creation:**
     * **3D Modeling & Texturing:** Creating realistic machine parts and environments.
@@ -57,8 +49,6 @@ This repository consolidates my knowledge ranging from **OPC-UA Machine Communic
     * Utilizing **Next.js** to render interactive 3D Digital Twin applications in the browser.
 
 ### 🔹 Advanced Physics Simulation
-![Robot Modeling]
-![Physics Simulation]
 
 * **Robotics Modeling:** Rigging and animating industrial robot arms to mirror real-world kinematics.
 * **Physics-Based Simulation:**
@@ -69,8 +59,6 @@ This repository consolidates my knowledge ranging from **OPC-UA Machine Communic
 
 ## 🧠 4. Data Processing and Machine Learning
 **Goal:** Extracting intelligence from industrial data to enable Predictive Maintenance and Process Optimization.
-
-![Python Machine Learning]
 
 ### 🔹 Data Science Pipeline
 * **Data Generation & Processing:**
